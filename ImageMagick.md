@@ -1,5 +1,7 @@
 ImageMagick is used to extract metadata and create JPEG files for images that the core Java JDK does not support (e.g. HEIC).
-Note that output JPEG files are rotated "up".
+Note that output JPEG files are rotated "up". 
+
+The JavaXT Media Server has been developed using ImageMagick version **7.1.1** (Q16-HDRI)
 
 ## Ubuntu Installation
 
