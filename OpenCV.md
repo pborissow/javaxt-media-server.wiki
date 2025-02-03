@@ -15,3 +15,4 @@ The JavaXT Media Server has been developed using the following models from [Open
 The following code was used to help develop the JavaXT Media Server
 - [face_recognize.cpp](https://github.com/opencv/opencv/blob/4.x/modules/objdetect/src/face_recognize.cpp)
 - [FaceEngine.java](https://github.com/rh-id/a-jarwis/blob/master/ml-engine/src/main/java/m/co/rh/id/a_jarwis/ml_engine/provider/component/FaceEngine.java)
+- [tutorial_dnn_face](https://docs.opencv.org/4.x/d0/dd4/tutorial_dnn_face.html)
