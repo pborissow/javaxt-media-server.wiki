@@ -10,7 +10,10 @@ The JavaXT Media Server has been developed using the following models from [Open
 - [face_detection_yunet_2023mar](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) is used to extract faces
 - [face_recognition_sface_2021dec](https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface) is used for facial recognition
 
-To use these models, simply download the `.onnx` files and put them in the `models` folder, `opencv` subfolder.
+To use these models, simply download the `.onnx` files and put them in the `models` folder, `opencv` subfolder. Example:
+
+![image](https://github.com/user-attachments/assets/0897a295-a42a-4718-b60f-03090ee88b38)
+
 
 
 ## Reference Code
